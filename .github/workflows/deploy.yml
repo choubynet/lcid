@@ -27,7 +27,7 @@ jobs:
         run: npm install
 
       - name: Build
-        run: BASE_PATH=/lcid npm run build
+        run: BASE_PATH=/lcid SITE_ORIGIN=https://choubynet.github.io npm run build
 
       - name: Setup Pages
         uses: actions/configure-pages@v5
