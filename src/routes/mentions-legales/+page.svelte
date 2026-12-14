@@ -15,6 +15,8 @@
 		6 impasse la Mière du Bas, La Graverie<br />
 		14350 Souleuvre en Bocage, France<br />
 		SIRET : 403 311 731 00067<br />
+		RCS : 403 311 731 R.C.S. Caen<br />
+		TVA intracommunautaire : FR 79 403 311 731<br />
 		Numéro de déclaration d’activité de formation : 28140299914, enregistré auprès du préfet de la région
 		Normandie (cet enregistrement ne vaut pas agrément de l’État)<br />
 		Téléphone : <a href="tel:+33475234552">(+33) 4.75.23.45.52</a><br />
