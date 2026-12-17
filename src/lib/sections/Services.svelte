@@ -3,6 +3,9 @@
 
 	let showFormationDetails = $state(false)
 
+	// Certificat Qualiopi (PDF dans static/pdf), consultable depuis la fenêtre Formation
+	const CERTIFICAT_QUALIOPI = 'Certificat-Qualiopi-QUA006681.pdf'
+
 	// Programmes de formation (taux de satisfaction et de réussite en %, PDF dans static/pdf)
 	const programs = [
 		{
@@ -198,7 +201,19 @@
 					<button class="close-btn" onclick={() => (showFormationDetails = false)}>&times;</button>
 
 					<div class="modal-header">
-						<img src="{base}/images/Qualiopi-logo.png" alt="Logo Qualiopi" class="qualiopi-logo" />
+						<a
+							href="{base}/pdf/{CERTIFICAT_QUALIOPI}"
+							target="_blank"
+							rel="external noopener noreferrer"
+							class="qualiopi-link"
+							title="Ouvrir le certificat Qualiopi (PDF)"
+						>
+							<img
+								src="{base}/images/Qualiopi-logo.png"
+								alt="Logo Qualiopi"
+								class="qualiopi-logo"
+							/>
+						</a>
 						<div class="header-text">
 							<h3>Prestataire de formation professionnelle</h3>
 							<p>Numéro de Déclaration d'Activité de formation (1) :</p>
@@ -206,6 +221,15 @@
 								<strong>N° 28140299914</strong> enregistré auprès du préfet de la région Normandie.
 							</p>
 							<p class="footnote">(1) Cet enregistrement ne vaut pas agrément de l'État.</p>
+							<p class="certificat-link">
+								<a
+									href="{base}/pdf/{CERTIFICAT_QUALIOPI}"
+									target="_blank"
+									rel="external noopener noreferrer"
+								>
+									Consulter notre certificat Qualiopi (PDF)
+								</a>
+							</p>
 						</div>
 					</div>
 
@@ -368,9 +392,38 @@
 		border-bottom: 1px solid #eee;
 	}
 
+	.qualiopi-link {
+		display: inline-block;
+		flex-shrink: 0;
+		border-radius: 8px;
+		transition: transform 0.2s;
+	}
+
+	.qualiopi-link:hover {
+		transform: scale(1.03);
+	}
+
+	.qualiopi-link:focus-visible {
+		outline: 2px solid var(--primary);
+		outline-offset: 4px;
+	}
+
 	.qualiopi-logo {
 		height: 100px;
 		width: auto;
+	}
+
+	.certificat-link {
+		margin-top: 0.75rem;
+	}
+
+	.certificat-link a {
+		color: var(--primary);
+		font-weight: 600;
+	}
+
+	.certificat-link a:hover {
+		text-decoration: underline;
 	}
 
 	.header-text h3 {
